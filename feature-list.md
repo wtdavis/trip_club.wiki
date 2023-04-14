@@ -1,0 +1,28 @@
+MVP list
+
+Trip Club is an trip planner app. The app allows friends to collaborate while planning a trip. A user can create a trip, add events and add friends who will go on a trip. Friends can vote up or down for events. This way all participants will get to experience only the best events. 
+
+## 1. Hosting on Render (0.5 day)
+## 2. Production README (0.5 day)
+## 3. An account creation, login, logout, demo login
+* Users can signup and login
+* Checking password and email
+* Demo user login
+
+## 4. Trips - CRUD (1 day)
+* Users can create, view, update and delete trips
+* A trip has a brief summary and collection of events
+
+## 5. Events - CRUD (2 days)
+* An owner of a trip can add events to a trip
+* An owner of a trip can view, add, delete and update events
+
+## 6. Voting on events - CRUD (1 day)
+* Every friend can vote an event up and down 
+
+
+### BONUS features
+## 1. Comments on an event - CRUD 
+## 2. Google Maps
+## 3. Calendar
+## 4. Media Upload
