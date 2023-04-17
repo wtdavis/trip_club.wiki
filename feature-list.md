@@ -32,8 +32,6 @@ const userSchema = new Schema({
     required: true
   }
 }, {
-  // tells mongoose to add and maintain `createdAt` and `updatedAt` fields with
-  // datetime timestamps
   timestamps: true
 });
 ```
@@ -66,3 +64,9 @@ const userSchema = new Schema({
 ## 2. Google Maps
 ## 3. Calendar
 ## 4. Media Upload
+
+# Our Team
+## Team Lead - [Will Davis](https://github.com/wtdavis)
+## Frontend Lead - Will Davis
+## Backend Lead - Will Davis
+
