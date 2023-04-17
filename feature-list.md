@@ -41,6 +41,46 @@ const userSchema = new Schema({
   timestamps: true
 });
 ```
+Trip Schema: 
+```javascript
+const tripSchema = new Schema({
+    author_id: {
+        type:Schema.Types.ObjectId,
+        ref: 'User',
+        required: true
+    },
+    title: {
+        type: String,
+        required: true
+    },
+    description: { 
+        type: String
+    },
+    // events: {
+    //     type: Array,
+    //     ref: 'Event'
+    // },
+
+    // collaborators: {
+        // type: Array,
+        // ref: 'User'
+        // }
+    cost: {
+        type: Integer
+    },
+    startDate: {
+        type: Date
+    },
+    endDate: {
+        type: Date
+    },
+    // images: {
+    //     type: Array,
+    // }
+}, {
+    timestamps: true
+});
+```
 
 ## Frontend
 ```javascript
