@@ -2,9 +2,49 @@ MVP list
 
 Trip Club is an trip planner app. The app allows friends to collaborate while planning a trip. A user can create a trip, add events and add friends who will go on a trip. Friends can vote up or down for events. This way all participants will get to experience only the best events. 
 
+## Technologies Used
+# MERN Stack
+The application utilizes the MERN Stack - a combination of MongoDB, Express.js, React.js and Node.js. This framework choice facilitated the use of Javascript for both the front and back end. The MongoDB stores the user's information and recorded history as NoSQL objects, while the Node.js scripts are responsible for posting and fetching this data, which is subsequently displayed on the React frontend.
+
+
+## Implementation details
+
+## Backend
+MongoDB has the following schemas:
+- User
+- Trip
+- Event
+- Search
+
+User schema:
+```javascript
+const userSchema = new Schema({
+  username: {
+    type: String,
+    required: true
+  },
+  email: {
+    type: String,
+    required: true
+  },
+  hashedPassword: {
+    type: String,
+    required: true
+  }
+}, {
+  // tells mongoose to add and maintain `createdAt` and `updatedAt` fields with
+  // datetime timestamps
+  timestamps: true
+});
+```
+
+## Frontend
+
+ 
+# Workflow
 ## 1. Hosting on Render (0.5 day)
 ## 2. Production README (0.5 day)
-## 3. An account creation, login, logout, demo login
+## 3. An account creation, login, logout, demo login (0.5 day)
 * Users can signup and login
 * Checking password and email
 * Demo user login
@@ -13,7 +53,7 @@ Trip Club is an trip planner app. The app allows friends to collaborate while pl
 * Users can create, view, update and delete trips
 * A trip has a brief summary and collection of events
 
-## 5. Events - CRUD (2 days)
+## 5. Events - CRUD (1 days)
 * An owner of a trip can add events to a trip
 * An owner of a trip can view, add, delete and update events
 
