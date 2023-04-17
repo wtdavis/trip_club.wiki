@@ -79,10 +79,10 @@ const userSchema = new Schema({
 
 
 ## BONUS features
-# 1. Comments on an event - CRUD 
-# 2. Google Maps
-# 3. Calendar
-# 4. Media Upload
+1. Comments on an event - CRUD 
+2. Google Maps
+3. Calendar
+4. Media Upload
 
 # Our Team
 Team Lead - [Will Davis](https://github.com/wtdavis) zeisen33
