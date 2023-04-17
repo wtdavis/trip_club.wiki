@@ -1,5 +1,5 @@
 # `Routes`
-| backend           | frontend  |           |
+| backend           | frontend  |     Page  |
 |-------------------|-----------|-----------|
 |                   | '/'       | Splash    |
 |                   | '/login'  |           |
