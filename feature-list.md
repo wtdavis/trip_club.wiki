@@ -5,6 +5,12 @@ Trip Club is an trip planner app. The app allows friends to collaborate while pl
 # Technologies Used
 ## MERN Stack
 The application utilizes the MERN Stack - a combination of MongoDB, Express.js, React.js and Node.js. This framework choice facilitated the use of Javascript for both the front and back end. The MongoDB stores the user's information and recorded history as NoSQL objects, while the Node.js scripts are responsible for posting and fetching this data, which is subsequently displayed on the React frontend.
+- Languages: JavaScript, HTML, CSS
+- Frontend: React-Redux
+- Routes and Backend: Express.js and MongoDB
+- Hosting on Render
+- Asset Storage: AWS
+- Map: Google Maps
 
 
 # Implementation details
@@ -37,7 +43,20 @@ const userSchema = new Schema({
 ```
 
 ## Frontend
+```javascript
+<>
+      <NavBar />
+      <Switch>
+        <AuthRoute exact path="/" component={SplashPage} />
+        <AuthRoute exact path="/login" component={LoginForm} />
+        <AuthRoute exact path="/signup" component={SignupForm} />
 
+        <ProtectedRoute exact path="/profile" component={Profile} />
+        <ProtectedRoute exact path="/trips" component={Trips} />       
+        <ProtectedRoute exact path="/trips/new" component={TripForm} />
+      </Switch>
+    </>
+```
  
 # Workflow
 ## 1. Hosting on Render (0.5 day)
@@ -66,7 +85,7 @@ const userSchema = new Schema({
 ## 4. Media Upload
 
 # Our Team
-## Team Lead - [Will Davis](https://github.com/wtdavis)
-## Frontend Lead - Will Davis
-## Backend Lead - Will Davis
+Team Lead - [Will Davis](https://github.com/wtdavis) zeisen33
+Frontend Lead - [Olga Bessonova](https://github.com/olga-bessonova)
+Backend Lead - [Zane Eisen](https://github.com/zeisen33)
 
