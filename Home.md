@@ -7,6 +7,7 @@ Live Page
 Trip Club is an trip planner app. The app allows friends to collaborate while planning a trip. A user can create a trip, add events and add friends who will go on a trip. Friends can vote up or down for events. This way all participants will get to experience only the best events. 
 
 ### [Database Schema](Database-Schema)
+### [Routes](Routes)
 
 # Technologies Used
 ## MERN Stack
