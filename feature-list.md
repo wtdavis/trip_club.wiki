@@ -78,11 +78,11 @@ const userSchema = new Schema({
 * Every friend can vote an event up and down 
 
 
-### BONUS features
-## 1. Comments on an event - CRUD 
-## 2. Google Maps
-## 3. Calendar
-## 4. Media Upload
+## BONUS features
+# 1. Comments on an event - CRUD 
+# 2. Google Maps
+# 3. Calendar
+# 4. Media Upload
 
 # Our Team
 Team Lead - [Will Davis](https://github.com/wtdavis) zeisen33
