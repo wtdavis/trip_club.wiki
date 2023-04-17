@@ -85,7 +85,7 @@ const userSchema = new Schema({
 4. Media Upload
 
 # Our Team
-Team Lead - [Will Davis](https://github.com/wtdavis) zeisen33
-Frontend Lead - [Olga Bessonova](https://github.com/olga-bessonova)
-Backend Lead - [Zane Eisen](https://github.com/zeisen33)
+- Team Lead - [Will Davis](https://github.com/wtdavis) zeisen33
+- Frontend Lead - [Olga Bessonova](https://github.com/olga-bessonova)
+- Backend Lead - [Zane Eisen](https://github.com/zeisen33)
 
