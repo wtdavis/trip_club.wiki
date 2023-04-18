@@ -1,6 +1,6 @@
 Welcome to the Trip Club wiki!
 
-Live Page
+[Live Page](https://tripclub.onrender.com)
 
 # About
 
