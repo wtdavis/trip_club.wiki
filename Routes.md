@@ -1,8 +1,8 @@
 | backend                 | frontend      |     Page  | Store               |   Redux                 |
 |-------------------------|---------------|-----------|---------------------|-------------------------| 
 |                         | /             | Splash    |                     |                         | 
-| api/users/login         | /login        |           |                     |                         |
-| api/users/register      | /signup       |           |                     |                         |
+| /api/users/login        | /login        |           |                     |                         |
+| /api/users/register     | /signup       |           |                     |                         |
 |                         | /trips        |           |                     |                         |
 |                         | /profile      |           |                     |                         |
 | /api/trips/user/${id}   |               |           |                     |                         |
