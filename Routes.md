@@ -5,7 +5,7 @@
 | /api/users/register     | /signup       |           |                     |                         |
 | /api/trips GET (index)  | /trips        |           |                     |                         |
 | /api/trips POST (create)|               |           |                     |                         |
-| /api/trips/:id GET (show) |             |           |                     |                         |
+| /api/trips/:id GET (show) | /trips/show |           |                     |  when click on a trip   |
 | /api/trips/author/:userId (GET) (shows trips user is author of) |    |  | |                         |
 | /api/trips/user/:userId (GET) (shows trips user is collaborator of) | | | |                         |
 |                         | /profile      |           |                     |                         |
