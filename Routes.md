@@ -3,7 +3,11 @@
 |                         | /             | Splash    |                     |                         | 
 | /api/users/login        | /login        |           |                     |                         |
 | /api/users/register     | /signup       |           |                     |                         |
-|                         | /trips        |           |                     |                         |
+| /api/trips GET (index)  | /trips        |           |                     |                         |
+| /api/trips POST (create)|               |           |                     |                         |
+| /api/trips/:id GET (show) |             |           |                     |                         |
+| /api/trips/author/:userId (GET) (shows trips user is author of) |    |  | |                         |
+| /api/trips/user/:userId (GET) (shows trips user is collaborator of) | | | |                         |
 |                         | /profile      |           |                     |                         |
 | /api/trips/user/${id}   |               |           |                     |                         |
 |                         | /about        |           |                     |                         |
