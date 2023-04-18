@@ -7,7 +7,7 @@
 |                       |'/trips'   |           |
 |                       |'/profile' |           |
 |'/api/trips/user/${id}'|           |           |
-|                       | /about    |           |
+|                       | '/about'  |           |
 | '/'                   |'/tweets'  |           | all possible tweets
 |'api/users/login'      |'/login'   |           |
 |'api/users/register'   |'/signup'  |           |
